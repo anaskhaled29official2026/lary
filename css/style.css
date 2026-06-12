@@ -1,0 +1,299 @@
+.bg-color{
+    background-color: #f1f1f1;
+    padding: 100px 0;
+}
+
+
+
+header{
+    height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)) ,url(../imgs/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.max-w-500{
+    max-width:500px;
+} 
+
+.w-fit-contant{
+    width: fit-content;
+}
+
+.captian h2::after{
+    content: '';
+    animation:  infinite 3s  text ;
+    }
+    @keyframes text{
+        0%{
+        content: " |";
+        }
+    
+        10%{
+        content: " Lar|";                                                
+        }
+    
+        20%{
+            content:" Larry|" ;
+        }
+        
+        30%{
+            content: " Larry Dan|";
+        }
+    
+        40%{
+            content: "  Larry Danie|";
+        }
+    
+        50%{
+            content: " Larry Daniels|"
+        }
+    
+        60%{
+            content: " De|";
+        }
+        
+        70%{
+            content: " Desi|";
+        }
+        80%{
+            content: " Design|";
+        }
+    
+        90%{
+            content: " Designer|";
+        }
+    
+        100%{
+            content: " |"
+        }
+    }
+
+    header .header-contant{
+        padding-top: 150px; 
+    } 
+
+    header h2{
+        max-width: 500px;
+        font-size: 60px;
+        font-weight: 300;
+    }
+    
+    header span{
+        font-size: 50px;
+        font-weight: 100;
+    }
+
+    .captian .icon i{
+        font-size: 15px;
+        border: 1px solid transparent;
+        background-color: rgba(0, 0, 0,.5);
+        border-radius: 50%;
+        padding: 10px;
+        
+    }
+
+
+    .captian{
+    position: absolute;
+    width: 500px;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50% );
+    }
+    
+
+    .about .text p{
+    color: gray;        
+    }
+
+    .about .text span{
+        color: gray;
+    }
+
+.about .text .item h6{
+position: absolute;
+padding-top: 5px;
+padding-left: 10px;
+left: 0;
+}
+
+.about .text .item p{
+    position: absolute;
+    padding-top: 15PX;
+    padding-right: 10PX;
+    right: 0;
+}
+
+.about .text .one{
+background-color: black;
+border: 1px solid black;
+border-radius: 5px;
+color: white;
+padding:8px 10px;
+}
+
+.about .text .one:hover{
+    background-color: white;
+    color: black;
+}
+
+.about .text .btn{
+    padding:8px 10px;
+    margin-bottom: 5px;
+}
+
+
+.Services .icon i{
+    border: 1px solid transparent;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.Services .item:hover{
+    i{
+        background-color: black;
+        color: white;
+    }
+    
+}
+
+.Services .item .textSide p{
+    color: gray;
+    font-size: 14px;
+}
+
+.Portfolio .all-card .layer{
+position: absolute;
+inset: 0;
+background-color: rgba(0, 0, 0, 0.5);
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+opacity: 0;
+transition:0.3s;
+}
+
+.Portfolio .all-card:hover .layer{
+    opacity: 1;
+}
+
+.Portfolio .all-card img{
+    transition: 0.3s;
+ } 
+
+.Portfolio .all-card:hover img{
+transform: scale(1.5);
+}
+
+.Portfolio .all-card .card-icon{
+    transform: translateY(500px);
+    transition: 0.5s;
+}
+
+.Portfolio .all-card:hover .card-icon{
+    transform: translatey(0);
+}
+
+.Portfolio .all-card .card-icon i{
+padding: 8px;
+border: black 1px solid;
+border-radius: 50%;
+background-color: black;
+}
+
+.Portfolio .all-card .card-icon i:hover{
+    background-color: white;
+    color: black;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: black;
+    background-color:transparent;
+}
+
+.nav-link {
+    display: block;
+    padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+    font-size: var(--bs-nav-link-font-size);
+    font-weight: var(--bs-nav-link-font-weight);
+    color:black;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+.nav-link:focus, .nav-link:hover {
+    color:black;
+}
+
+
+.Testimonials .carousel-item img{
+    width: 100px;
+    height: 100px;
+
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #d6d6d6;
+    width: 15px;
+    height: 15px;
+    border: 1px solid transparent;
+    border-radius: 50%;
+
+}
+
+
+.nam{
+    padding: 100px;
+}
+
+.Our-Team .side-text{
+    background-color: #343434;
+}
+
+
+.Our-Team .side-img .layer{
+    position: absolute;
+    inset: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255,0.5);
+    opacity: 0;
+    transform: rotateY(180deg) scale(0);
+    transition: 0.3s;
+}
+
+.Our-Team .side-img:hover .layer{
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+.Our-Team .side-img i{
+    padding: 10px;
+    border: black 1px solid;
+    border-radius: 50%;
+    background-color: black;
+}
+.Our-Team .side-img i:hover{
+    background-color: white;
+    color: black;
+} 
+
+.Our-Team .side-img img{
+    transition: 0.3s;
+}
+
+.Our-Team .side-img:hover img{
+transform: scale(1.1);
+}
+
+.contact{
+    padding: 100px 0;
+}
+
